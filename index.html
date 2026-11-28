@@ -35,8 +35,8 @@ h1{font-family:'Alex Brush',cursive;font-weight:400;position:relative;font-size:
 .msg.b{font-weight:600;letter-spacing:.04em}
 .go{margin-top:16px}
 .count{font-size:14px;font-style:italic;color:var(--navy2);margin:0 0 10px}
-.link{display:inline-block;font-size:12px;letter-spacing:.26em;font-weight:600;color:var(--navy);text-decoration:none;padding:10px 20px;border:1px solid rgba(45,68,116,.5);transition:background .4s,color .4s}
-.link:hover,.link:focus-visible{background:var(--navy);color:var(--ivory)}
+.link{display:inline-block;font-size:12px;letter-spacing:.26em;font-weight:600;color:#fff;background:var(--navy);text-decoration:none;padding:12px 24px;border:1px solid var(--navy);box-shadow:0 6px 16px rgba(45,68,116,.35);transition:background .3s,transform .3s}
+.link:hover,.link:focus-visible{background:#3d5a94;transform:translateY(-1px)}
 .petal{position:fixed;top:-30px;width:12px;height:16px;border-radius:70% 0 70% 0;background:#fff;opacity:.0;pointer-events:none;animation:fall linear infinite;z-index:3}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @keyframes rise{from{opacity:0;transform:translateY(24px) scale(.97)}to{opacity:1;transform:none}}
@@ -96,7 +96,7 @@ document.querySelectorAll("svg[data-s]").forEach(function(svg){
 var R=rng(+svg.dataset.s*977+13),white=svg.dataset.w==="1",pal=white?WHITE:BLUE,ctr=white?"#e6d79c":"#f4efe0";
 var g=el(svg,"g",{});
 el(g,"path",{d:"M6 200C14 160 30 120 60 84",stroke:"#4a6d3b","stroke-width":2,fill:"none"});
-leaf(g,22,168,-70,1);leaf(g,34,140,-20,1.05);leaf(g,100,112,10,.9);leaf(g,50,100,-105,.8);leaf(g,76,150,-5,.85);
+leaf(g,22,168,-70,1);if(svg.dataset.s==="11"){leaf(g,44,152,-24,.55);leaf(g,104,64,-12,.85);leaf(g,98,74,2,.7);leaf(g,50,100,-105,.8)}else{leaf(g,34,140,-20,1.05);leaf(g,100,112,10,.9);leaf(g,50,100,-105,.8);leaf(g,76,150,-5,.85)}
 var big=white?11:6.2;
 cluster(g,R,66,70,white?36:38,white?44:110,pal,ctr,big);
 cluster(g,R,114,30,white?18:21,white?14:38,pal,ctr,big);

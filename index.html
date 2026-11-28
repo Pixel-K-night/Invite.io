@@ -71,7 +71,7 @@ h1{font-family:'Alex Brush',cursive;font-weight:400;position:relative;font-size:
     <p class="msg s">Have a safe journey, and see you at the venue.</p>
     <p class="msg b">We look forward to celebrating with you!</p>
     <div class="go">
-      <p class="count" id="count">Taking you to the celebration venue in 4 seconds...</p>
+      <p class="count" id="count">Taking you to the celebration venue in 9 seconds...</p>
       <a class="link" id="open" href="https://maps.app.goo.gl/kXzvi98Ub5Cu4EuE9" target="_blank" rel="noopener">OPEN VENUE DIRECTIONS ↗</a>
     </div>
   </div>
@@ -107,7 +107,7 @@ for(var i=0;i<9;i++){var p=document.createElement("i");p.className="petal";
 p.style.left=(Math.random()*100)+"vw";p.style.animationDuration=(14+Math.random()*12)+"s";
 p.style.animationDelay=(-Math.random()*20)+"s";p.style.transform="scale("+(.6+Math.random()*.7)+")";
 p.style.background=i%2?"#fff":"#c3d1e8";document.body.appendChild(p)}
-var URL_="https://maps.app.goo.gl/kXzvi98Ub5Cu4EuE9",left=4,c=document.getElementById("count");
+var URL_="https://maps.app.goo.gl/kXzvi98Ub5Cu4EuE9",left=9,c=document.getElementById("count");
 var t=setInterval(function(){left--;
 if(left>0){c.textContent="Taking you to the celebration venue in "+left+" second"+(left>1?"s":"")+"..."}
 else{clearInterval(t);c.textContent="Opening the venue directions...";

@@ -1,118 +1,386 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>VYAS VIVAHA – Vyas &amp; Deeksha</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<style>
-:root{--sky:#b4c6dc;--sky2:#c9d7e8;--ivory:#f6f2e6;--navy:#2d4474;--navy2:#4a5f8a;--sage:#5d7d48;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-*,*::before,*::after{box-sizing:inherit}
-html,body{height:100%;margin:0}
-body{background:radial-gradient(ellipse at 30% 20%,var(--sky2),var(--sky) 70%);font-family:'Cormorant Garamond',Georgia,serif;color:var(--navy);overflow:hidden;display:flex;align-items:center;justify-content:center;position:relative}
-body::before{content:"";position:fixed;inset:0;opacity:.35;pointer-events:none;mix-blend-mode:soft-light;
-background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E")}
-.bgfl{position:fixed;width:min(46vw,300px);aspect-ratio:1;pointer-events:none;opacity:.95}
-.bgfl.l{left:-6vw;top:8vh}.bgfl.r{right:-8vw;bottom:4vh;transform:scale(-1,-1)}
-.card{position:relative;width:min(92vw,440px);max-height:94vh;background:var(--ivory);padding:clamp(34px,7vh,60px) 28px clamp(30px,6vh,48px);text-align:center;box-shadow:0 18px 50px rgba(40,60,100,.28),0 2px 6px rgba(40,60,100,.15);overflow:hidden}
-.card::before{content:"";position:absolute;inset:10px;border:1px solid rgba(45,68,116,.28);pointer-events:none}
-.card::after{content:"";position:absolute;inset:14px;border:1px solid rgba(45,68,116,.12);pointer-events:none}
-.fl{position:absolute;width:62%;aspect-ratio:1;pointer-events:none}
-.tl{left:-12%;top:-11%;width:70%}.br{right:12%;bottom:-16%;width:46%;transform:rotate(-8deg) scaleX(-1)}
-.tr{right:-20%;top:38%;width:50%;transform:scaleX(-1) rotate(70deg)}.bl{left:-14%;bottom:-8%;width:52%;transform:scaleY(-1) rotate(-10deg)}
-.in{position:relative;z-index:2}
-.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--navy2);margin:0 0 6px}
-h1{font-family:'Alex Brush',cursive;font-weight:400;position:relative;font-size:clamp(50px,15vw,76px);line-height:.95;margin:4px 0 2px;color:var(--navy)}
-.hl{position:absolute;z-index:-1;left:6%;top:6%;width:62px;height:auto;transform:rotate(-24deg)}
-.sub{font-style:italic;font-size:17px;letter-spacing:.06em;color:var(--navy2);margin:0}
-.div{display:block;margin:16px auto 12px;width:210px}
-.names{font-family:'Alex Brush',cursive;font-size:clamp(34px,10vw,46px);line-height:1;margin:2px 0 14px}
-.msg{font-size:clamp(16px,4.4vw,19px);line-height:1.5;margin:0 auto 10px;max-width:310px}
-.msg.s{font-style:italic;color:var(--navy2)}
-.msg.b{font-weight:600;letter-spacing:.04em}
-.go{margin-top:16px}
-.count{font-size:14px;font-style:italic;color:var(--navy2);margin:0 0 10px}
-.link{display:inline-block;font-size:12px;letter-spacing:.26em;font-weight:600;color:#fff;background:var(--navy);text-decoration:none;padding:12px 24px;border:1px solid var(--navy);box-shadow:0 6px 16px rgba(45,68,116,.35);transition:background .3s,transform .3s}
-.link:hover,.link:focus-visible{background:#3d5a94;transform:translateY(-1px)}
-.petal{position:fixed;top:-30px;width:12px;height:16px;border-radius:70% 0 70% 0;background:#fff;opacity:.0;pointer-events:none;animation:fall linear infinite;z-index:3}
-@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-@keyframes rise{from{opacity:0;transform:translateY(24px) scale(.97)}to{opacity:1;transform:none}}
-@keyframes fall{0%{transform:translate(0,0) rotate(0);opacity:0}10%{opacity:.8}90%{opacity:.7}100%{transform:translate(60px,110vh) rotate(420deg);opacity:0}}
-@keyframes sway{0%,100%{transform:rotate(0)}50%{transform:rotate(2.5deg)}}
-.fl svg,.bgfl svg{transform-origin:0 0;animation:sway 9s ease-in-out infinite}
-@media (max-height:640px){.div{margin:8px auto}.msg{margin-bottom:6px}}
-@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important}}
-</style>
-</head>
-<body>
-<div class="bgfl l"><svg viewBox="0 0 200 200" data-s="3" data-w="1"></svg></div>
-<div class="bgfl r"><svg viewBox="0 0 200 200" data-s="8" data-w="1"></svg></div>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101018">
+  <meta name="description" content="A little celebration for our forever. Join Raghu Vyas & Deeksha on 31 January 2027.">
+  <title>Forever, but make it a party — Vyas & Deeksha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#101018;--paper:#f6f2e9;--lime:#d6ff3f;--pink:#ff6b9d;--blue:#7b7cff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--ink);color:var(--paper);font-family:"DM Sans",sans-serif;overflow-x:hidden}
+    a{color:inherit}
 
-<main class="card">
-  <div class="fl tl"><svg viewBox="0 0 200 200" data-s="11"></svg></div>
-  <div class="fl tr"><svg viewBox="0 0 200 200" data-s="21"></svg></div>
-  <div class="fl bl"><svg viewBox="0 0 200 200" data-s="31"></svg></div>
-  <div class="fl br"><svg viewBox="0 0 200 200" data-s="41"></svg></div>
-  <div class="in">
-    <p class="eyebrow">Together with our families</p>
-    <h1>Vyas Vivaha</h1>
-    <p class="sub">A celebration of love · 2027</p>
-    <svg class="div" viewBox="0 0 210 24" fill="none" stroke="#2d4474" stroke-width="1" stroke-linecap="round">
-      <path d="M4 12h74M132 12h74" opacity=".5"/>
-      <path d="M105 5c6 3 6 11 0 14-6-3-6-11 0-14z" fill="#9fb4d6" stroke="none"/>
-      <path d="M92 12c5-7 9-1 13 0M118 12c-5-7-9-1-13 0" stroke="#5d7d48"/>
-      <circle cx="84" cy="12" r="1.6" fill="#2d4474"/><circle cx="126" cy="12" r="1.6" fill="#2d4474"/>
-    </svg>
-    <div class="names">Vyas &amp; Deeksha</div>
-    <p class="msg">We are so happy to receive you.</p>
-    <p class="msg s">Have a safe journey, and see you at the venue.</p>
-    <p class="msg b">We look forward to celebrating with you!</p>
-    <div class="go">
-      <p class="count" id="count">Taking you to the celebration venue in 9 seconds...</p>
-      <a class="link" id="open" href="https://maps.app.goo.gl/kXzvi98Ub5Cu4EuE9" target="_blank" rel="noopener">OPEN VENUE DIRECTIONS ↗</a>
+    /* Full-page celebration lighting: animated lasers, moving spotlights and glitter. */
+    .club-lights{position:fixed;inset:0;z-index:3;pointer-events:none;overflow:hidden;isolation:isolate}
+    .club-lights:before,.club-lights:after{content:"";position:absolute;inset:-35%;
+      background:conic-gradient(from 0deg at 50% 50%,transparent 0 8%,#ff4fa522 10%,transparent 15% 30%,#6c70ff26 34%,transparent 40% 57%,#28e7ff1c 62%,transparent 69% 84%,#ffc85a20 89%,transparent 94%);
+      filter:blur(22px);animation:club-rotate 22s linear infinite;mix-blend-mode:screen}
+    .club-lights:after{inset:-45%;opacity:.65;animation:club-rotate 31s linear infinite reverse;filter:blur(36px)}
+    .laser{position:absolute;width:2px;height:150vh;top:-25vh;left:var(--x);transform:rotate(var(--angle));transform-origin:top;
+      background:linear-gradient(180deg,transparent 0%,var(--laser-color) 18%,#fff 21%,var(--laser-color) 23%,transparent 72%);
+      opacity:0;filter:drop-shadow(0 0 5px var(--laser-color)) drop-shadow(0 0 15px var(--laser-color));
+      animation:laser-sweep var(--duration) ease-in-out var(--delay) infinite alternate}
+    .spotlight{position:absolute;top:-25%;left:var(--x);width:clamp(100px,18vw,260px);height:110vh;
+      background:linear-gradient(180deg,var(--spot-color),transparent 76%);clip-path:polygon(42% 0,58% 0,100% 100%,0 100%);
+      opacity:.1;filter:blur(18px);transform-origin:top center;animation:spot-sweep var(--duration) ease-in-out var(--delay) infinite alternate}
+    .club-glitter{position:absolute;width:3px;height:3px;left:var(--x);top:var(--y);border-radius:50%;
+      background:var(--glitter-color);box-shadow:0 0 7px 2px var(--glitter-color);opacity:0;
+      animation:glitter-pop var(--duration) ease-in-out var(--delay) infinite}
+    .hero,.details,.party,.topline,.footer{position:relative;z-index:1}
+    .hero{isolation:isolate}
+    .party{isolation:isolate}
+    .details{isolation:isolate}
+    .grain{position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E")}
+    .topline{display:flex;justify-content:space-between;align-items:center;padding:22px 5vw;font:11px "DM Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:#aaa}
+    .topline b{color:var(--lime);font-weight:500}
+    .hero{min-height:calc(100svh - 60px);padding:7vh 7vw 8vh;display:flex;flex-direction:column;justify-content:center;position:relative;isolation:isolate}
+    .eyebrow{font:12px "DM Mono",monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--lime);display:flex;align-items:center;gap:12px}
+    .eyebrow:before{content:"";width:34px;height:1px;background:var(--lime)}
+    h1{font-size:clamp(3.5rem,10.8vw,10rem);line-height:.88;letter-spacing:-.085em;margin:28px 0 22px;max-width:1100px;font-weight:900}
+    h1 .script{font-family:"Playfair Display",serif;font-weight:600;font-style:italic;color:var(--pink);letter-spacing:-.07em}
+    .hero-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-top:22px;max-width:1100px}
+    .names{font-size:clamp(1.1rem,2.2vw,1.8rem);font-weight:700;letter-spacing:-.04em}
+    .names span{color:var(--lime);font-family:"Playfair Display",serif;font-style:italic}
+    .note{max-width:290px;color:#aaa;font-size:13px;line-height:1.6}
+    .sticker{position:absolute;right:12%;top:17%;width:clamp(100px,15vw,190px);aspect-ratio:1;border-radius:50%;background:var(--lime);color:var(--ink);display:grid;place-items:center;text-align:center;transform:rotate(12deg);box-shadow:0 0 70px #d6ff3f22;animation:float 5s ease-in-out infinite}
+    .sticker strong{font-size:clamp(1.1rem,2.3vw,2rem);line-height:.95;letter-spacing:-.07em}
+    .sticker small{font:9px "DM Mono",monospace;letter-spacing:.15em;text-transform:uppercase}
+    .spark{position:absolute;color:var(--pink);font-size:30px;animation:twinkle 2.5s ease-in-out infinite}
+    .s1{right:36%;top:29%}.s2{right:8%;bottom:20%;color:var(--lime);animation-delay:1s}
+    .scroll{position:absolute;bottom:25px;left:7vw;font:10px "DM Mono",monospace;letter-spacing:.2em;color:#777;text-transform:uppercase}
+    .details{background:var(--paper);color:var(--ink);padding:100px 7vw;position:relative}
+    .section-tag{font:11px "DM Mono",monospace;letter-spacing:.2em;text-transform:uppercase;color:#777}
+    .details h2{font-size:clamp(2.8rem,7vw,6.7rem);line-height:.9;letter-spacing:-.08em;margin:20px 0 55px;max-width:850px}
+    .details h2 em{font-family:"Playfair Display",serif;color:#f05a8a}
+    .info-grid{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:1px;background:#d8d3c8;border:1px solid #d8d3c8}
+    .wedding-grid{grid-template-columns:1fr 1fr;margin-bottom:18px}
+    .event-label{font:10px "DM Mono",monospace;letter-spacing:.18em;text-transform:uppercase;color:#777;margin:0 0 10px}
+    .info{background:var(--paper);padding:28px;min-height:160px}
+    .info label{display:block;font:10px "DM Mono",monospace;letter-spacing:.18em;text-transform:uppercase;color:#777;margin-bottom:18px}
+    .info strong{font-size:clamp(1.15rem,2vw,1.8rem);letter-spacing:-.05em;line-height:1.1;display:block}
+    .info p{font-size:13px;color:#777;margin:9px 0 0;line-height:1.5}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .wedding-reveal-panel{margin-top:30px;animation:ceremony-in .55s ease both}
+    .wedding-reveal-panel[hidden]{display:none}
+    @keyframes ceremony-in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;border:1px solid #344f70;padding:15px 20px;font:11px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase;transition:background .25s,color .25s,transform .25s,box-shadow .25s;cursor:pointer}
+    .btn.primary{background:#101018;color:#f6f2e9;border-color:#101018}
+    .btn.calendar,.btn.directions{background:transparent;color:#101018;border-color:#101018}
+    .btn:hover{transform:translateY(-2px)}
+    .btn.primary:hover{background:#30303a;border-color:#30303a;box-shadow:4px 4px 0 #d8d3c8}
+    .btn.calendar:hover,.btn.directions:hover{background:#101018;color:#f6f2e9;box-shadow:4px 4px 0 #d8d3c8}
+    .party{padding:100px 7vw 90px;text-align:center;position:relative;overflow:hidden}
+    .party .big{font-size:clamp(3rem,9vw,8rem);font-weight:900;line-height:.86;letter-spacing:-.09em;margin:25px auto;max-width:1000px}
+    .party .big span{color:var(--lime)}
+    .party p{color:#aaa;max-width:440px;margin:25px auto;line-height:1.7;font-size:14px}
+    .footer{border-top:1px solid #292933;padding:22px 7vw;display:flex;justify-content:space-between;gap:20px;color:#777;font:10px "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase}
+    .orb{position:absolute;width:260px;height:260px;border-radius:50%;filter:blur(70px);opacity:.14;pointer-events:none;background:var(--blue);right:-100px;top:10%}
+    .orb.two{background:var(--pink);left:-140px;right:auto;top:50%}
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    .confetti{position:fixed;top:-12px;width:7px;height:12px;z-index:8;pointer-events:none;animation:fall linear forwards}
+
+    @keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.1}}
+    @keyframes club-rotate{to{transform:rotate(360deg)}}
+    @keyframes laser-sweep{0%{opacity:0;transform:rotate(calc(var(--angle) - 22deg)) translateX(-5vw)}35%{opacity:.8}100%{opacity:.08;transform:rotate(calc(var(--angle) + 22deg)) translateX(5vw)}}
+    @keyframes spot-sweep{from{transform:rotate(-24deg);opacity:.04}to{transform:rotate(24deg);opacity:.19}}
+    @keyframes glitter-pop{0%,100%{opacity:0;transform:scale(.4)}45%{opacity:.9;transform:scale(1.8)}65%{opacity:.2;transform:scale(.7)}}
+    @keyframes float{0%,100%{transform:translateY(0) rotate(12deg)}50%{transform:translateY(-15px) rotate(5deg)}}
+    @keyframes twinkle{0%,100%{transform:scale(.7) rotate(0);opacity:.5}50%{transform:scale(1.25) rotate(35deg);opacity:1}}
+    @media(max-width:700px){
+      .topline{padding:18px 6vw;font-size:9px}.hero{padding:10vh 6vw 12vh;min-height:90svh}
+      h1{font-size:clamp(3.6rem,17vw,7rem);margin-top:36px}.sticker{right:7%;top:8%;width:100px}
+      .hero-bottom{display:block}.note{margin-top:18px}.scroll{left:6vw}
+      .details{padding:75px 6vw}.info-grid{grid-template-columns:1fr}.info{min-height:unset;padding:23px}
+      .party{padding:80px 6vw}.footer{padding:20px 6vw;flex-direction:column}
+    }
+    @media(prefers-reduced-motion:reduce){.laser,.spotlight,.club-glitter,.club-lights:before,.club-lights:after{animation:none!important;opacity:.08}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+  
+    /* VIP ticket intro — the original V1 page below remains unchanged. */
+    body.ticket-locked{overflow:hidden}
+    .vip-gate{position:fixed;inset:0;z-index:30;display:grid;place-items:center;padding:24px;background:
+      radial-gradient(circle at 15% 15%,#7b7cff22,transparent 28%),
+      radial-gradient(circle at 85% 85%,#ff6b9d22,transparent 30%),#101018;transition:opacity .65s ease,visibility .65s ease}
+    .vip-gate.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
+    /* Energetic luxury-party atmosphere, layered behind the unchanged VIP ticket. */
+    .vip-atmosphere{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 50% 48%,#25243a 0%,#171725 42%,#101018 78%)}
+    .vip-ticket{z-index:2}
+    .light-beam{position:absolute;top:-35%;width:28vw;height:150%;min-width:180px;opacity:.18;filter:blur(22px);transform-origin:50% 0%;mix-blend-mode:screen}
+    .beam-one{left:8%;background:linear-gradient(180deg,#e8c77b88,transparent 72%);transform:rotate(28deg);animation:beam-sweep-one 8s ease-in-out infinite alternate}
+    .beam-two{right:9%;background:linear-gradient(180deg,#9d8cff88,transparent 72%);transform:rotate(-32deg);animation:beam-sweep-two 9s ease-in-out infinite alternate}
+    .beam-three{left:42%;width:18vw;background:linear-gradient(180deg,#f3a6b788,transparent 72%);transform:rotate(8deg);opacity:.12;animation:beam-sweep-three 7s ease-in-out infinite alternate}
+    .ambient-glow{position:absolute;width:42vw;height:42vw;max-width:620px;max-height:620px;border-radius:50%;filter:blur(90px);opacity:.16}
+    .glow-gold{background:#d9b66c;left:-15%;top:-25%;animation:glow-drift 11s ease-in-out infinite alternate}
+    .glow-rose{background:#b85c86;right:-16%;bottom:-30%;animation:glow-drift 13s ease-in-out infinite alternate-reverse}
+    .glow-violet{background:#6258bb;width:28vw;height:28vw;left:38%;bottom:-28%;opacity:.13;animation:glow-drift 10s ease-in-out infinite alternate}
+    .party-particles{position:absolute;inset:0}
+    .party-particle{position:absolute;top:105%;width:4px;height:4px;border-radius:50%;background:#f4d99b;box-shadow:0 0 10px 2px #f4d99b88;opacity:0;animation:particle-rise linear infinite}
+    .party-particle:nth-child(3n){width:3px;height:3px;background:#f7b8cc;box-shadow:0 0 12px 2px #f7b8cc88}
+    .party-particle:nth-child(4n){width:2px;height:2px;background:#c5bbff;box-shadow:0 0 11px 2px #c5bbff99}
+    .disco-glint{position:absolute;left:50%;top:9%;width:170px;height:170px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,#fff6d522 0 2%,transparent 3% 100%);opacity:.35;filter:blur(1px);animation:glint-pulse 3.5s ease-in-out infinite}
+    .vip-ticket{width:min(760px,100%);position:relative;display:grid;grid-template-columns:1fr 150px;
+      background:#f6f2e9;color:#101018;border:1px solid #d6ff3f;box-shadow:0 25px 90px #0009;transform:rotate(-1deg);
+      animation:ticket-arrive .85s cubic-bezier(.2,.8,.2,1) both}
+    .vip-ticket:before,.vip-ticket:after{content:"";position:absolute;right:137px;width:26px;height:26px;border-radius:50%;background:#101018;z-index:2}
+    .vip-ticket:before{top:-13px}.vip-ticket:after{bottom:-13px}
+    .vip-main{padding:clamp(25px,5vw,48px);position:relative;overflow:hidden}
+    .vip-kicker,.vip-stub-label{font:10px "DM Mono",monospace;letter-spacing:.2em;text-transform:uppercase}
+    .vip-kicker{color:#686879}
+    .vip-title{font-size:clamp(2.2rem,7vw,4.8rem);line-height:.9;letter-spacing:-.085em;font-weight:900;margin:25px 0 12px}
+    .vip-title em{font-family:"Playfair Display",serif;color:#f05a8a}
+    .vip-sub{font:italic 17px "Playfair Display",serif;color:#626274}
+    .vip-name-wrap{margin-top:32px;border-top:1px solid #d6d1c7;padding-top:18px}
+    .vip-name-label{display:block;font:9px "DM Mono",monospace;letter-spacing:.18em;text-transform:uppercase;color:#777;margin-bottom:8px}
+    .vip-name{display:block;width:100%;border-bottom:1px solid #aaa69e;background:transparent;color:#101018;
+      font:700 clamp(1.15rem,3vw,1.7rem) "DM Sans",sans-serif;padding:5px 0 9px;overflow-wrap:anywhere}
+    .vip-meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:23px;font:10px "DM Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#686879}
+    .vip-meta strong{display:block;color:#101018;font:700 14px "DM Sans",sans-serif;letter-spacing:0;margin-top:5px}
+    .vip-stub{border-left:1px dashed #b7b1a6;background:#e9e4d9;display:flex;flex-direction:column;align-items:center;justify-content:space-between;
+      padding:26px 15px;text-align:center}
+    .vip-stub-label{color:#6b6a70;writing-mode:vertical-rl;transform:rotate(180deg)}
+    .vip-star{font-size:36px;color:#7b7cff}
+    .vip-number{font:10px "DM Mono",monospace;letter-spacing:.12em;color:#666}
+    .vip-bars{height:42px;width:100%;max-width:90px;background:repeating-linear-gradient(90deg,#101018 0 2px,transparent 2px 5px);opacity:.8}
+    .vip-enter{margin-top:25px;border:0;background:#d6ff3f;color:#101018;padding:14px 20px;
+      font:11px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:transform .2s,box-shadow .2s}
+    .vip-enter:hover{transform:translateY(-3px);box-shadow:5px 5px 0 #ff6b9d}
+    .vip-hint{font:10px "DM Mono",monospace;color:#777;margin:12px 0 0;letter-spacing:.04em}
+    @keyframes ticket-arrive{from{opacity:0;transform:translateY(28px) rotate(-4deg)}to{opacity:1;transform:rotate(-1deg)}}
+    @keyframes beam-sweep-one{from{transform:rotate(17deg) translateX(-5vw)}to{transform:rotate(43deg) translateX(8vw)}}
+    @keyframes beam-sweep-two{from{transform:rotate(-42deg) translateX(7vw)}to{transform:rotate(-17deg) translateX(-7vw)}}
+    @keyframes beam-sweep-three{from{transform:rotate(-8deg) translateX(-8vw)}to{transform:rotate(23deg) translateX(8vw)}}
+    @keyframes glow-drift{from{transform:translate3d(-4vw,-2vh,0) scale(.9)}to{transform:translate3d(5vw,4vh,0) scale(1.12)}}
+    @keyframes particle-rise{0%{transform:translate3d(0,0,0) scale(.4);opacity:0}12%{opacity:.9}80%{opacity:.65}100%{transform:translate3d(var(--drift,30px),-120vh,0) scale(1.15);opacity:0}}
+    @keyframes glint-pulse{0%,100%{opacity:.18;transform:translateX(-50%) scale(.85)}50%{opacity:.55;transform:translateX(-50%) scale(1.12)}}
+    @media(max-width:560px){.vip-ticket{grid-template-columns:1fr 82px}.vip-ticket:before,.vip-ticket:after{right:69px}
+      .vip-main{padding:25px 20px}.vip-stub{padding:20px 8px}.vip-meta{gap:14px}.vip-title{margin-top:20px}}
+    @media(prefers-reduced-motion:reduce){.vip-ticket{animation:none}.vip-gate{transition:none}.light-beam,.ambient-glow,.party-particle,.disco-glint{animation:none!important}.party-particle{opacity:.25}}
+
+  </style>
+</head>
+<body class="ticket-locked">
+
+  <div class="vip-gate" id="vipGate" role="dialog" aria-modal="true" aria-label="Your VIP invitation">
+    <div class="vip-atmosphere" aria-hidden="true">
+      <div class="light-beam beam-one"></div><div class="light-beam beam-two"></div><div class="light-beam beam-three"></div>
+      <div class="ambient-glow glow-gold"></div><div class="ambient-glow glow-rose"></div><div class="ambient-glow glow-violet"></div>
+      <div class="party-particles" id="partyParticles"></div><div class="disco-glint"></div>
+    </div>
+    <div class="vip-ticket">
+      <div class="vip-main">
+        <div class="vip-kicker">Vyas &amp; Deeksha</div>
+        <div class="vip-title">You're on<br>the <em>list.</em></div>
+        <div class="vip-sub">A little VIP pass to our forever party.</div>
+        <div class="vip-name-wrap">
+          <span class="vip-name-label">This ticket belongs to</span>
+          <span class="vip-name" id="vipGuestName">Special Guest</span>
+        </div>
+        <div class="vip-meta">
+          <div>Admit <strong>VIP</strong></div>
+          <div>Date <strong>31 JAN 2027</strong></div>
+          <div>Entry <strong>7:00 PM onwards</strong></div>
+        </div>
+        <button class="vip-enter" id="vipEnter" type="button">Enter the celebration ↗</button>
+        <p class="vip-hint">Your invitation is waiting inside.</p>
+      </div>
+      <div class="vip-stub">
+        <div class="vip-stub-label">Official celebration pass</div>
+        <div class="vip-star">✳</div>
+        <div class="vip-number">VIP · 31.01.27</div>
+        <div class="vip-bars" aria-hidden="true"></div>
+        <div class="vip-number">V × D</div>
+      </div>
     </div>
   </div>
-</main>
 
-<script>
-(function(){
-var NS="http://www.w3.org/2000/svg";
-function rng(s){return function(){s=(s*16807)%2147483647;return (s-1)/2147483646}}
-function el(p,n,a){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
-var BLUE=["#9db3d9","#b4c5e4","#c8d5ec","#e3eaf6","#7f9ac7","#aebfe0"],WHITE=["#ffffff","#fffdf6","#f7f1dd","#fbf7ea"];
-function leaf(g,x,y,rot,sc){var l=el(g,"g",{transform:"translate("+x+" "+y+") rotate("+rot+") scale("+sc+")"});
-el(l,"path",{d:"M0 0C6-15 30-20 56 0C30 20 6 15 0 0Z",fill:"#4a6d3b"});
-el(l,"path",{d:"M0 0C10-7 38-7 52 0C38 7 10 7 0 0Z",fill:"#6f9358",opacity:".5"});
-el(l,"path",{d:"M2 0H48",stroke:"#3f5a2f","stroke-width":".8",opacity:".7"})}
-function floret(g,x,y,s,c,ctr,r){var f=el(g,"g",{transform:"translate("+x+" "+y+") rotate("+r+")"});
-for(var i=0;i<4;i++)el(f,"ellipse",{cx:0,cy:-s*.55,rx:s*.42,ry:s*.62,fill:c,transform:"rotate("+(i*90)+")",opacity:".96"});
-el(f,"circle",{r:s*.16,fill:ctr})}
-function cluster(g,R,cx,cy,rad,n,pal,ctr,sz){for(var i=0;i<n;i++){var a=R()*6.283,d=rad*Math.sqrt(R());
-floret(g,cx+Math.cos(a)*d*1.05,cy+Math.sin(a)*d*.9,sz*(.75+R()*.6),pal[Math.floor(R()*pal.length)],ctr,R()*90)}}
-document.querySelectorAll("svg[data-s]").forEach(function(svg){
-var R=rng(+svg.dataset.s*977+13),white=svg.dataset.w==="1",pal=white?WHITE:BLUE,ctr=white?"#e6d79c":"#f4efe0";
-var g=el(svg,"g",{});
-el(g,"path",{d:"M6 200C14 160 30 120 60 84",stroke:"#4a6d3b","stroke-width":2,fill:"none"});
-leaf(g,22,168,-70,1);if(svg.dataset.s==="11"){leaf(g,44,152,-24,.55);leaf(g,104,64,-12,.85);leaf(g,98,74,2,.7);leaf(g,50,100,-105,.8)}else{leaf(g,34,140,-20,1.05);leaf(g,100,112,10,.9);leaf(g,50,100,-105,.8);leaf(g,76,150,-5,.85)}
-var big=white?11:6.2;
-cluster(g,R,66,70,white?36:38,white?44:110,pal,ctr,big);
-cluster(g,R,114,30,white?18:21,white?14:38,pal,ctr,big);
-cluster(g,R,26,108,white?15:17,white?10:28,pal,ctr,big);
-cluster(g,R,122,84,white?10:12,white?6:14,pal,ctr,big);
-});
-for(var i=0;i<9;i++){var p=document.createElement("i");p.className="petal";
-p.style.left=(Math.random()*100)+"vw";p.style.animationDuration=(14+Math.random()*12)+"s";
-p.style.animationDelay=(-Math.random()*20)+"s";p.style.transform="scale("+(.6+Math.random()*.7)+")";
-p.style.background=i%2?"#fff":"#c3d1e8";document.body.appendChild(p)}
-var URL_="https://maps.app.goo.gl/kXzvi98Ub5Cu4EuE9",left=9,c=document.getElementById("count");
-var t=setInterval(function(){left--;
-if(left>0){c.textContent="Taking you to the celebration venue in "+left+" second"+(left>1?"s":"")+"..."}
-else{clearInterval(t);c.textContent="Opening the venue directions...";
-try{window.top.location.href=URL_}catch(e){window.location.href=URL_}}},1000);
-})();
-</script>
+  <div class="club-lights" id="clubLights" aria-hidden="true"></div>\n  <div class="grain"></div>
+  <header class="topline"><span>VYAS &amp; DEEKSHA <b>✳</b></span><span>VYAS × DEEKSHA / 2027</span></header>
+
+  <main>
+    <section class="hero">
+      <div class="orb"></div>
+      <div class="eyebrow">A very important social announcement</div>
+      <h1>We're throwing<br>a party for<br>our <span class="script">forever!</span></h1>
+      <div class="sticker"><div><small>Save the date</small><br><strong>31<br>JAN</strong><br><small>2027 · Sunday</small></div></div>
+      <span class="spark s1">✳</span><span class="spark s2">✦</span>
+      <div class="hero-bottom">
+        <div class="names">Raghu Vyas <span>&</span> Deeksha</div>
+        <div class="note">The vows are happening. The celebrations are happening. And obviously, you’re on the guest list.</div>
+      </div>
+      <div class="scroll">Scroll for the good stuff ↓</div>
+    </section>
+
+    <section class="details">
+      <div class="orb two"></div>
+      <div class="section-tag reveal">01 / The when & where</div>
+      <h2 class="reveal">One night.<br>All our <em>people.</em></h2>
+      <p class="event-label reveal">The reception</p>
+      <div class="info-grid reveal">
+        <div class="info"><label>The date</label><strong>Sunday<br>31 January 2027</strong><p>Keep the day free.</p></div>
+        <div class="info"><label>The time</label><strong>7:00 PM<br>onwards</strong><p>Come ready to celebrate.</p></div>
+        <div class="info"><label>The place</label><strong>Illam Hospitality<br>& Banquets</strong><p>Sholinganallur, Chennai</p></div>
+      </div>
+      <div class="wedding-reveal-panel" id="weddingReveal" hidden>
+        <p class="event-label">The wedding ceremony</p>
+        <div class="info-grid wedding-grid">
+          <div class="info"><label>The date</label><strong>Monday<br>1 February 2027</strong><p>The day we tie the knot.</p></div>
+          <div class="info"><label>Muhurtham</label><strong>9:00 AM – 10:00 AM</strong><p>Our wedding ceremony.</p></div>
+        </div>
+      </div>
+      <div class="actions reveal">
+        <button class="btn primary" id="weddingRevealBtn" type="button" aria-expanded="false" aria-controls="weddingReveal">Reveal wedding date ↗</button>
+        <button class="btn calendar" id="calendar">Add to calendar +</button>
+        <a class="btn directions" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Illam+Hospitality+%26+Banquets+Sholinganallur+Chennai">Get directions ↗</a>
+      </div>
+    </section>
+
+    <section class="party">
+      <div class="section-tag reveal">02 / The only agenda</div>
+      <div class="big reveal">Good people.<br><span>Great music.</span><br>Forever stories.</div>
+      <p class="reveal">No formalities. No long speeches (we’ll try). Just our favourite people, a little dancing, a lot of laughter, and one very big reason to celebrate.</p>
+      <div class="reveal" style="font:11px 'DM Mono',monospace;letter-spacing:.16em;color:var(--lime);text-transform:uppercase">You bring the energy. We’ll bring the forever.</div>
+    </section>
+  </main>
+
+  <footer class="footer"><span>Made with love, sent with excitement.</span><span>Raghu Vyas & Deeksha · 31.01.27</span></footer>
+
+  <script>
+
+    // Build the full-page silent dance-floor lighting rig.
+    (function(){
+      const rig=document.getElementById('clubLights');
+      const colors=['#ff4fa5','#8b7cff','#36d9ff','#ffd166','#b8ff5c'];
+      for(let i=0;i<9;i++){
+        const beam=document.createElement('i');beam.className='laser';
+        beam.style.setProperty('--x',(5+i*11)+'%');
+        beam.style.setProperty('--angle',(-18+Math.random()*36)+'deg');
+        beam.style.setProperty('--laser-color',colors[i%colors.length]);
+        beam.style.setProperty('--duration',(4.5+Math.random()*5)+'s');
+        beam.style.setProperty('--delay',(-Math.random()*8)+'s');
+        rig.appendChild(beam);
+      }
+      for(let i=0;i<5;i++){
+        const spot=document.createElement('i');spot.className='spotlight';
+        spot.style.setProperty('--x',(i*23-5)+'%');
+        spot.style.setProperty('--spot-color',colors[(i+1)%colors.length]+'66');
+        spot.style.setProperty('--duration',(6+Math.random()*5)+'s');
+        spot.style.setProperty('--delay',(-Math.random()*8)+'s');
+        rig.appendChild(spot);
+      }
+      for(let i=0;i<42;i++){
+        const glint=document.createElement('i');glint.className='club-glitter';
+        glint.style.setProperty('--x',Math.random()*100+'%');
+        glint.style.setProperty('--y',Math.random()*100+'%');
+        glint.style.setProperty('--glitter-color',colors[i%colors.length]);
+        glint.style.setProperty('--duration',(2+Math.random()*4)+'s');
+        glint.style.setProperty('--delay',(-Math.random()*6)+'s');
+        rig.appendChild(glint);
+      }
+    })();
+
+    // Reveal sections as they enter the screen.
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12});
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // A small burst of confetti when the page opens.
+    function confettiBurst(count=42) {
+      const colors = ['#d6ff3f','#ff6b9d','#7b7cff','#f6f2e9'];
+      for (let i=0;i<count;i++) {
+        const piece=document.createElement('i');
+        piece.className='confetti';
+        piece.style.left=Math.random()*100+'vw';
+        piece.style.background=colors[Math.floor(Math.random()*colors.length)];
+        piece.style.animationDuration=(3+Math.random()*3)+'s';
+        piece.style.animationDelay=(Math.random()*.8)+'s';
+        piece.style.transform=`rotate(${Math.random()*180}deg)`;
+        document.body.appendChild(piece);
+        setTimeout(()=>piece.remove(),7000);
+      }
+    }
+    window.addEventListener('load',()=>setTimeout(()=>confettiBurst(),250));
+
+    // Reveal the wedding ceremony date only when the guest asks to see it.
+    document.getElementById('weddingRevealBtn').addEventListener('click', () => {
+      const panel = document.getElementById('weddingReveal');
+      const button = document.getElementById('weddingRevealBtn');
+      const isOpening = panel.hidden;
+      panel.hidden = !isOpening;
+      button.setAttribute('aria-expanded', String(isOpening));
+      button.textContent = isOpening ? 'Hide wedding date ↑' : 'Reveal wedding date ↗';
+      if (isOpening) {
+        window.setTimeout(() => panel.scrollIntoView({behavior:'smooth', block:'center'}), 80);
+      }
+    });
+
+    // Build and download a calendar event in the visitor's browser.
+    document.getElementById('calendar').addEventListener('click', () => {
+      const ics = [
+        'BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Vyas and Deeksha//Friends Reception//EN',
+        'BEGIN:VEVENT','UID:vyas-deeksha-reception-20270131@invite',
+        'DTSTAMP:20261130T000000Z','DTSTART:20270131T133000Z',
+        'SUMMARY:Vyas & Deeksha — Reception',
+        'LOCATION:Illam Hospitality & Banquets\\, Sholinganallur\\, Chennai',
+        'DESCRIPTION:We’re throwing a party for our forever!',
+        'END:VEVENT','END:VCALENDAR'
+      ].join('\r\n');
+      const blob=new Blob([ics],{type:'text/calendar;charset=utf-8'});
+      const url=URL.createObjectURL(blob);
+      const a=document.createElement('a');a.href=url;a.download='Vyas-Deeksha-Reception.ics';a.click();
+      URL.revokeObjectURL(url);
+    });
+  </script>
+
+  <script>
+    (function(){
+      const gate=document.getElementById('vipGate');
+      const nameDisplay=document.getElementById('vipGuestName');
+      const params=new URLSearchParams(window.location.search);
+      const suppliedName=(params.get('name')||params.get('guest')||'').trim();
+      // Guest name remains fixed text on the original VIP ticket.
+      nameDisplay.textContent=suppliedName || 'Special Guest';
+
+      // Silent floating champagne, rose and violet particles behind the ticket.
+      const particleField=document.getElementById('partyParticles');
+      for(let i=0;i<52;i++){
+        const particle=document.createElement('i');
+        particle.className='party-particle';
+        particle.style.left=(Math.random()*100)+'%';
+        particle.style.animationDuration=(7+Math.random()*10)+'s';
+        particle.style.animationDelay=(-Math.random()*16)+'s';
+        particle.style.setProperty('--drift',((Math.random()-.5)*180)+'px');
+        particleField.appendChild(particle);
+      }
+
+      // Short silent sparkle burst as the guest enters the original V1 invitation.
+      function entranceSparkle(){
+        const colors=['#e8c77b','#f7b8cc','#c5bbff','#fff2d2'];
+        for(let i=0;i<64;i++){
+          const bit=document.createElement('i');bit.className='confetti';
+          bit.style.left=(Math.random()*100)+'vw';bit.style.background=colors[Math.floor(Math.random()*colors.length)];
+          bit.style.width=(3+Math.random()*5)+'px';bit.style.height=(5+Math.random()*9)+'px';
+          bit.style.animationDuration=(2.2+Math.random()*2.4)+'s';bit.style.animationDelay=(Math.random()*.35)+'s';
+          document.body.appendChild(bit);window.setTimeout(()=>bit.remove(),5200);
+        }
+      }
+      document.getElementById('vipEnter').addEventListener('click',()=>{
+        entranceSparkle();gate.classList.add('is-hidden');document.body.classList.remove('ticket-locked');
+        window.setTimeout(()=>gate.remove(),700);
+      });
+    })();
+  </script>
+
 </body>
 </html>
